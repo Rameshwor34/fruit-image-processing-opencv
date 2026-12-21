@@ -1,5 +1,7 @@
 # Fruit Image Processing with OpenCV
 
+[**Open website**](https://rameshwor34.github.io/fruit-image-processing-opencv/)
+
 A comprehensive image processing project using **Python, OpenCV, NumPy, and Matplotlib** for automated fruit analysis, segmentation, morphology, edge detection, and shape-based feature detection.
 
 ## Overview
